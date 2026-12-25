@@ -144,3 +144,8 @@ A **CD4052** dual 4-channel analog multiplexer routes one of 4 preset voltage ta
 
 * **Authors:** Mohamed Mostafa Nasr & Mohamed Nasser
 * **Academic Supervisor:** Eng. Mahmoud Mohamed
+---
+## Mohamed Mostafa Nasr
+Electronics & Communications Engineering student working across Analog IC Design, Verilog/RTL, DSP, Embedded/IoT, and AI.
+- GitHub: [github.com/MMNT-ai](https://github.com/MMNT-ai)
+- LinkedIn: [linkedin.com/in/mohamed-mostafa-0b732234a](https://www.linkedin.com/in/mohamed-mostafa-0b732234a)
